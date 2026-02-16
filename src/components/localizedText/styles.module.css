@@ -1,0 +1,31 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #e6e6e6;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+.card {
+  text-align: center;
+}
+
+.title {
+  font-size: 56px;
+  font-weight: 700;
+
+  color: #c9a7ff;
+
+  margin-bottom: 24px;
+
+  text-shadow: 0 2px 6px rgba(160, 120, 255, 0.25);
+}
+
+.desc {
+  font-size: 18px;
+  color: #555;
+}
+
